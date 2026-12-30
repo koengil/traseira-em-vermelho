@@ -1,12 +1,12 @@
 # Traseira em vermelho
 
-Cena 3D interativa, em Three.js, da traseira de um esportivo clássico em um estúdio vermelho.
+Cena 3D interativa, em Three.js, de um esportivo clássico em um estúdio vermelho.
 
 **Abrir:** https://koengil.github.io/traseira-em-vermelho/
 
-- Arraste para girar o carro de leve (ou use as setas).
+- Arraste para dar a volta no carro inteiro (ou use as setas).
 - **Ligar motor** (tecla M, ou clique nos canos): partida, tremor, fumaça e lanternas acesas.
-- **Acelerar** (tecla A): toque para uma acelerada curta, segure para subir a rotação.
+- **Acelerar** (tecla A), com o motor ligado: o carro arranca e some no horizonte. **Trazer o carro de volta** recomeça.
 - **Lanternas** (tecla L).
 
 ## Créditos do som
